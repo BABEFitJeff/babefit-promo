@@ -2,6 +2,9 @@ import React, { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, BadgeCheck, Check, ChevronDown, Dumbbell, Sparkles, UtensilsCrossed } from "lucide-react";
 import jeffreyVideoUrl from "./assets/9994d9f686642bc6-image_20261207_142406.mp4";
 import { generateQrModules } from "./qrcode";
+import TermsPage from "./TermsPage";
+import PrivacyPage from "./PrivacyPage";
+import RefundPage from "./RefundPage";
 
 const SIGNUP = "https://app.babefitapp.com/signup";
 const APP_SIGNUP = "https://app.babefitapp.com/signup";
@@ -89,6 +92,7 @@ const FAQS = [
 
 export default function App() {
   const [messageIndex, setMessageIndex] = useState(0);
+  const [legalPage, setLegalPage] = useState(null);
   const [openFaq, setOpenFaq] = useState(0);
 
   useEffect(() => {
@@ -272,15 +276,25 @@ export default function App() {
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <Logo dark />
           <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 font-semibold text-white/80">
-            <a className="hover:text-white" href="https://babefitapp.com/terms" target="_blank" rel="noopener">Terms</a>
-            <a className="hover:text-white" href="https://babefitapp.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>
-            <a className="hover:text-white" href="https://babefitapp.com/refund" target="_blank" rel="noopener">Refund Policy</a>
+            <button className="hover:text-white" onClick={()=>setLegalPage("terms")}>Terms</button>
+            <button className="hover:text-white" onClick={()=>setLegalPage("privacy")}>Privacy Policy</button>
+            <button className="hover:text-white" onClick={()=>setLegalPage("refund")}>Refund Policy</button>
           </nav>
         </div>
         <div className="border-t border-white/15">
           <p className="mx-auto max-w-7xl px-4 py-5 text-sm text-white/70 sm:px-6 lg:px-8">© 2026 BABEFit™. All rights reserved.</p>
         </div>
       </footer>
+      {legalPage && (
+        <div style={{position:"fixed",inset:0,background:"#fff",zIndex:9999,overflow:"auto"}}>
+          <div style={{textAlign:"right",padding:"12px 16px"}}>
+            <button onClick={()=>setLegalPage(null)} style={{padding:"8px 16px",borderRadius:20,border:"none",background:"#1a3c2a",color:"#fff",fontWeight:700,cursor:"pointer"}}>Close</button>
+          </div>
+          {legalPage==="terms" && <TermsPage />}
+          {legalPage==="privacy" && <PrivacyPage />}
+          {legalPage==="refund" && <RefundPage />}
+        </div>
+      )}
     </div>
   );
 }
