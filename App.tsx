@@ -75,11 +75,11 @@ const PLANS = [
 const FAQS = [
   {
     q: "When will I actually be billed?",
-    a: "Not until January 1, 2027 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â that's the New Year Special.",
+    a: "Not until January 1, 2027 — that's the New Year Special.",
   },
   {
     q: "Can I change levels later?",
-    a: "Yes ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â upgrade or downgrade anytime from your account.",
+    a: "Yes — upgrade or downgrade anytime from your account.",
   },
   {
     q: "Can I cancel?",
@@ -121,7 +121,7 @@ export default function App() {
                 One App. <span className="text-[var(--orange)]">Every Level.</span>
               </h1>
               <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-[var(--ink-soft)] sm:text-xl">
-                Workouts, meals, and coaching for every level ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Solo, Trainee, Trainer, and Owner. Train on your own, with a coach, or run your whole gym from one app.
+                Workouts, meals, and coaching for every level — Solo, Trainee, Trainer, and Owner. Train on your own, with a coach, or run your whole gym from one app.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href={SIGNUP} target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-full bg-[var(--orange)] px-6 py-3.5 font-bold text-white shadow-lg shadow-orange-200 hover:bg-[var(--orange-deep)]">
@@ -135,7 +135,7 @@ export default function App() {
                 <p className="flex flex-wrap items-center gap-2 font-black">
                   <Sparkles className="h-5 w-5 text-[var(--orange)]" aria-hidden="true" />
                   <span>New Year Special</span>
-                  <span className="text-[var(--orange)]">ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â sign up now and pay nothing until January 1, 2027.</span>
+                  <span className="text-[var(--orange)]">— sign up now and pay nothing until January 1, 2027.</span>
                 </p>
                 <p className="mt-2 text-[var(--ink-soft)]">Your card is not charged until 1/1/2027.</p>
               </div>
@@ -229,7 +229,7 @@ export default function App() {
           <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
             <div>
               <h2 className="text-[clamp(2rem,5vw,3.5rem)] font-black leading-[0.95] tracking-tight">On your phone? <span className="text-[var(--orange)]">Scan to join.</span></h2>
-              <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-white/80">Point your phone camera at the code —  it opens the signup page so you can create your account in about two minutes.</p>
+              <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-white/80">Point your phone camera at the code — it opens the signup page so you can create your account in about two minutes.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href={SIGNUP} target="_blank" rel="noopener" className="inline-flex items-center gap-2 rounded-full bg-[var(--orange)] px-6 py-3.5 font-bold text-white hover:bg-[var(--orange-deep)]">Create your account <ArrowRight className="h-5 w-5" aria-hidden="true" /></a>
                 <a href="#pricing" className="inline-flex items-center rounded-full border border-white/40 px-6 py-3 font-bold hover:border-white">Compare levels</a>
@@ -277,7 +277,7 @@ export default function App() {
           </nav>
         </div>
         <div className="border-t border-white/15">
-          <p className="mx-auto max-w-7xl px-4 py-5 text-sm text-white/70 sm:px-6 lg:px-8">ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â© 2026 BABEFitÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾Ãƒâ€šÃ‚Â¢. All rights reserved.</p>
+          <p className="mx-auto max-w-7xl px-4 py-5 text-sm text-white/70 sm:px-6 lg:px-8">© 2026 BABEFit™. All rights reserved.</p>
         </div>
       </footer>
     </div>
