@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=DM+Sans:wght@400;500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --orange: #ff6a00;
+  --orange-deep: #e85a00;
+  --orange-soft: #fff1e6;
+  --ink: #1a1a1a;
+  --ink-soft: #4b4b4b;
+  --surface: #ffffff;
+  --surface-warm: #fff8f1;
+  --line: #f0dcc8;
+  --green: #1f9d55;
+  --green-deep: #147a40;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--surface); color: var(--ink); font-family: 'DM Sans', system-ui, -apple-system, sans-serif; }
+h1, h2, h3, .display { font-family: 'Archivo', 'DM Sans', system-ui, sans-serif; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+@keyframes jeffrey-bob {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-11px) rotate(1deg); }
+}
+@keyframes jeffrey-wave {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-24deg); }
+  55% { transform: rotate(16deg); }
+  80% { transform: rotate(-10deg); }
+}
+@keyframes jeffrey-point {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(8deg); }
+}
+@keyframes bubble-in {
+  from { opacity: 0; transform: translateY(7px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+.jeffrey-bob { animation: jeffrey-bob 2.8s ease-in-out infinite; transform-origin: 50% 90%; }
+.jeffrey-float { animation: float-soft 3.4s ease-in-out infinite; }
+.jeffrey-wave-arm { animation: jeffrey-wave 1.8s ease-in-out infinite; transform-origin: 24px 76px; transform-box: fill-box; }
+.jeffrey-point-arm { animation: jeffrey-point 1.7s ease-in-out infinite; transform-origin: 18px 76px; transform-box: fill-box; }
+@keyframes jeffrey-photo-wave {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes jeffrey-photo-point {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(4deg); }
+}
+.jeffrey-photo-wave { animation: jeffrey-photo-wave 1.8s ease-in-out infinite; transform-origin: 50% 90%; }
+.jeffrey-photo-point { animation: jeffrey-photo-point 1.7s ease-in-out infinite; transform-origin: 50% 90%; }
+.speech-bubble { animation: bubble-in .35s ease both; }
+.qr-frame { background-image: linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line)); background-repeat: no-repeat; background-position: 0 0, 100% 0, 0 100%, 100% 100%; background-size: 28px 4px, 28px 4px, 4px 28px, 4px 28px; }
+@media (prefers-reduced-motion: reduce) {
+  .jeffrey-bob, .jeffrey-float, .jeffrey-wave-arm, .jeffrey-point-arm, .jeffrey-photo-wave, .jeffrey-photo-point { animation: none; }
+}
