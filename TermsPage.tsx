@@ -104,8 +104,6 @@ export default function TermsPage(){
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>19. Changes to the Service</h2>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>We may modify, suspend, or discontinue any part of the Service at any time, with or without notice, including features, pricing, and availability. We will make reasonable efforts to notify you of material changes that affect your use. We are not liable for any modification, suspension, or discontinuation of the Service.</p>
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>20. General Provisions</h2>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Governing Law. These Terms are governed by the laws of the State of South Carolina, without regard to its conflict-of-laws principles.</p>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Disputes. Any dispute arising from these Terms or the Service will be resolved in the state or federal courts located in Spartanburg, South Carolina.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Entire Agreement. These Terms, together with the Privacy Policy, constitute the entire agreement between you and BABEFit regarding the Service.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Severability. If any provision of these Terms is found unenforceable, the remaining provisions remain in full effect.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>No Waiver. Our failure to enforce any provision does not waive our right to enforce it later.</p>

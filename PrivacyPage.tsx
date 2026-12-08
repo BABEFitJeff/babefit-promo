@@ -81,7 +81,6 @@ export default function PrivacyPage(){
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>13. Contact Us</h2>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>If you have questions about this Privacy Policy, want to exercise a right in Section 7, or want to report a privacy concern, contact us at:</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Email: admin@babefitapp.com</p>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Mailing address: [Add a mailing address for BABEFit in Spartanburg, South Carolina, if you have one.]</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>We will make reasonable efforts to respond promptly.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}><b>By creating an account or using BABEFit, you acknowledge that you have read this Privacy Policy.</b></p>
       <div style={{textAlign:'center', marginTop:24}}><button onClick={()=>{window.location.href=(window.location.pathname.startsWith('/beta')?'/beta':'')+'/'}} style={{padding:'10px 20px', borderRadius:20, border:'none', background:'#1a3c2a', color:'#fff', fontWeight:700, cursor:'pointer'}}>Back to BABEFit</button></div>
