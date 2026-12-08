@@ -143,8 +143,9 @@ export default function App() {
 
             <div className="mx-auto w-full max-w-[560px] min-w-0">
               <div className="rounded-[2.5rem] bg-white px-6 pb-12 pt-8 text-center shadow-xl shadow-orange-100 sm:px-12 sm:pb-16 sm:pt-10">
-                <div className="speech-bubble relative mx-auto mb-8 inline-flex min-h- max-w-full items-center rounded-2xl rounded-br-md bg-white px-4 py-3 text-left font-bold shadow-md ring-1 ring-orange-100" key={messageIndex} aria-live="polite">
-                  <span className="[overflow-wrap:anywhere]">{MESSAGES[messageIndex]}</span>
+                <div className="speech-bubble relative mx-auto mb-8 inline-flex max-w-full items-center rounded-2xl rounded-br-md bg-white px-4 py-3 text-left font-bold shadow-md ring-1 ring-orange-100" key={messageIndex} aria-live="polite">
+                  <span className="invisible [overflow-wrap:anywhere]" aria-hidden="true">{MESSAGES[0]}</span>
+                  <span className="absolute inset-0 flex items-center px-4 py-3 [overflow-wrap:anywhere]">{MESSAGES[messageIndex]}</span>
                 </div>
                 <div className="mx-auto flex w-full justify-center">
                   <video
