@@ -3,7 +3,7 @@ import { ArrowRight, ArrowUpRight, BadgeCheck, Check, ChevronDown, Dumbbell, Spa
 import jeffreyVideoUrl from "./assets/9994d9f686642bc6-image_20261207_142406.mp4";
 import { generateQrModules } from "./qrcode";
 
-const SIGNUP = "https://babefitapp.com/signup";
+const SIGNUP = "https://app.babefitapp.com/signup";
 const APP_SIGNUP = "https://app.babefitapp.com/signup";
 const MESSAGES = [
   "Hi, I'm Jeffrey. Nice to meet you. Now let's get to work",
