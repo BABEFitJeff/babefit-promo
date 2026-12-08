@@ -110,7 +110,7 @@ export default function TermsPage(){
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Severability. If any provision of these Terms is found unenforceable, the remaining provisions remain in full effect.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>No Waiver. Our failure to enforce any provision does not waive our right to enforce it later.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Assignment. You may not assign these Terms without our consent. We may assign these Terms in connection with a merger, acquisition, or sale of assets.</p>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Contact. Questions about these Terms: BabeFit_Admin@yahoo.com.</p>
+        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Contact. Questions about these Terms: admin@babefitapp.com.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}><b>By creating an account or using BABEFit, you acknowledge that you have read and agree to these Terms and Conditions.</b></p>
       <div style={{textAlign:'center', marginTop:24}}><button onClick={()=>{window.location.href=(window.location.pathname.startsWith('/beta')?'/beta':'')+'/'}} style={{padding:'10px 20px', borderRadius:20, border:'none', background:'#1a3c2a', color:'#fff', fontWeight:700, cursor:'pointer'}}>Back to BABEFit</button></div>
     </div>

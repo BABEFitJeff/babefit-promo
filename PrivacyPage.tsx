@@ -24,7 +24,7 @@ export default function PrivacyPage(){
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Provide coaching features, including letting trainers view their clients' workouts and measurements and letting clients view their own results.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Create and manage your account, verify your identity, and keep you logged in during your session.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Process payments, manage subscriptions, and manage staff, beta-tester, and payment status.</p>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Communicate with you about your account, your workouts, your clients, new features, and Service updates, including introductory and administrative emails from BabeFit_Admin@yahoo.com.</p>
+        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Communicate with you about your account, your workouts, your clients, new features, and Service updates, including introductory and administrative emails from admin@babefitapp.com.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Enforce our Terms and Conditions, prevent fraud and misuse, and protect the security of the Service and our users.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Comply with legal obligations and respond to lawful requests.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>We do not sell your personal information.</p>
@@ -51,7 +51,7 @@ export default function PrivacyPage(){
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Measurement and workout history may be kept while your account is active so you and your trainer can view progress over time. If your trainer or organization leaves the Service, your own account records remain available to you unless you delete your account.</p>
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>6. Data Security</h2>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>We use reasonable administrative, technical, and physical safeguards designed to protect your information, including hashed passwords, role-based access controls (so users only see the records their role permits), and secure hosting. However, no method of transmission over the internet or electronic storage is completely secure, and we cannot guarantee absolute security.</p>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>You are responsible for keeping your login credentials confidential. Notify us immediately at BabeFit_Admin@yahoo.com if you believe your account has been compromised.</p>
+        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>You are responsible for keeping your login credentials confidential. Notify us immediately at admin@babefitapp.com if you believe your account has been compromised.</p>
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>7. Your Choices and Rights</h2>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Depending on the laws that apply to you, you may have the right to:</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Access the personal information we hold about you.</p>
@@ -59,10 +59,10 @@ export default function PrivacyPage(){
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Delete your account and personal information, subject to legal retention requirements in Section 5.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Object to or restrict certain processing of your information.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>• Withdraw consent where processing is based on consent.</p>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>To exercise these rights, contact us at BabeFit_Admin@yahoo.com. We will respond within the time required by applicable law. We may ask you to verify your identity (for example, by confirming your BABEFit ID or Easy Login) before fulfilling a request.</p>
+        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>To exercise these rights, contact us at admin@babefitapp.com. We will respond within the time required by applicable law. We may ask you to verify your identity (for example, by confirming your BABEFit ID or Easy Login) before fulfilling a request.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>You may also control some information directly in the Service — for example, updating your profile, uploading or changing a profile picture, and choosing which measurements to log.</p>
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>8. Children's Privacy</h2>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>The Service is not directed to children under 13, and we do not knowingly collect personal information from children under 13 without parental consent. If you are a parent or guardian and believe your child has provided personal information to us without your consent, contact us at BabeFit_Admin@yahoo.com and we will take reasonable steps to delete it.</p>
+        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>The Service is not directed to children under 13, and we do not knowingly collect personal information from children under 13 without parental consent. If you are a parent or guardian and believe your child has provided personal information to us without your consent, contact us at admin@babefitapp.com and we will take reasonable steps to delete it.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Users under 18 may use the Service only with the consent and supervision of a parent or legal guardian, as described in our Terms and Conditions.</p>
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>9. Cookies, Local Storage, and Session Storage</h2>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>The Service may use browser storage to operate, including:</p>
@@ -80,7 +80,7 @@ export default function PrivacyPage(){
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Pricing is subject to change as other features are added, as warranted by BABEFit app staff. Price changes do not change how we handle your personal information under this Policy.</p>
         <h2 style={{fontSize:19, margin:'22px 0 6px 0'}}>13. Contact Us</h2>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>If you have questions about this Privacy Policy, want to exercise a right in Section 7, or want to report a privacy concern, contact us at:</p>
-        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Email: BabeFit_Admin@yahoo.com</p>
+        <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Email: admin@babefitapp.com</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>Mailing address: [Add a mailing address for BABEFit in Spartanburg, South Carolina, if you have one.]</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}>We will make reasonable efforts to respond promptly.</p>
         <p style={{textAlign:'left', fontSize:14, lineHeight:1.6, margin:'0 0 8px 0'}}><b>By creating an account or using BABEFit, you acknowledge that you have read this Privacy Policy.</b></p>
