@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, BadgeCheck, Check, ChevronDown, Dumbbell, Sparkles, UtensilsCrossed } from "lucide-react";
 import jeffreyVideoUrl from "./assets/9994d9f686642bc6-image_20261207_142406.mp4";
 import { generateQrModules } from "./qrcode";
